@@ -4,7 +4,7 @@ import HomePage from './pages/HomePage';
 
 function App() {
   return (
-    <BrowserRouter basename="/cuhackit-2027">
+    <BrowserRouter basename="/CUhackit-2027">
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<HomePage />} />
